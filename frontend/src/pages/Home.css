@@ -1,0 +1,112 @@
+ion-menu {
+  --width: 260px;
+}
+
+ion-toolbar {
+  --background: #65a9e9;
+  --color: rgb(253, 247, 247);
+}
+
+h2 {
+  text-align: center;
+  color: #78cadf;
+  margin-top: 30px;
+}
+h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  color: #222;
+}
+
+h2 {
+  margin-top: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.ion-card {
+  text-align: center;
+  border-radius: 10px;
+}
+
+.ion-card ion-icon {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.tabla-container {
+  margin-top: 30px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.tabla-movimientos {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-movimientos th,
+.tabla-movimientos td {
+  padding: 10px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+.tabla-movimientos th {
+  background: #f8f8f8;
+  color: #333;
+}
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.card.blue { background-color: #3b82f6; }
+.card.green { background-color: #647bad; }
+.card.yellow { background-color: #94acee; }
+.card.red { background-color: #5f7386; }
+
+.tabla-movimientos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.tabla-movimientos th,
+.tabla-movimientos td {
+  padding: 0.75rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.tabla-movimientos th {
+  background: #f3f4f6;
+  font-weight: 600;
+}

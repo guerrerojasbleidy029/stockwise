@@ -1,0 +1,43 @@
+.texto-vacio {
+  text-align: center;
+  color: var(--ion-color-medium);
+  margin-top: 2rem;
+}
+
+.alerta-card {
+  transition: all 0.3s ease;
+  border-radius: 14px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.alerta-card:hover {
+  transform: scale(1.01);
+}
+
+.alerta-card.pendiente {
+  border-left: 6px solid var(--ion-color-warning);
+  background-color: #fff8e1;
+}
+
+.alerta-card.atendida {
+  border-left: 6px solid var(--ion-color-success);
+  background-color: #e8f5e9;
+}
+
+.mensaje {
+  font-size: 1rem;
+  color: var(--ion-color-dark);
+  margin-bottom: 10px;
+}
+
+.detalles {
+  font-size: 0.9rem;
+  color: var(--ion-color-medium);
+}
+
+.acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
